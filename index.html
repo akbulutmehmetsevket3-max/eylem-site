@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bizim Hikayemiz</title>
+
+<!-- FONTLAR -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+
+html{scroll-behavior:smooth;}
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(180deg,#ffe4ec,#e0f7fa);
+  overflow-x:hidden;
+}
+
+/* SECTION */
+.section{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.wrapper{
+  height:100vh;
+  overflow-y:scroll;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.15);
+  max-width:650px;
+  text-align:center;
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+
+.card.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* HEADINGS */
+h1,h2{
+  font-family:'Dancing Script',cursive;
+  color:#ff4d6d;
+}
+
+p{
+  color:#444;
+  line-height:1.6;
+}
+
+/* GALERİ */
+.gallery{
+  display:flex;
+  gap:10px;
+  overflow-x:auto;
+  padding-bottom:10px;
+}
+
+.gallery img{
+  width:220px;
+  height:300px;
+  object-fit:cover;
+  border-radius:15px;
+  flex-shrink:0;
+  transition:0.3s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+}
+
+/* BUTTON */
+button{
+  background:linear-gradient(45deg,#ff4d6d,#ff758f);
+  color:white;
+  border:none;
+  padding:15px 25px;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:15px;
+}
+
+/* LOGIN */
+.login{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+input{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #ccc;
+  margin-top:10px;
+}
+
+.info{
+  font-size:14px;
+  color:#888;
+  margin-top:10px;
+}
+
+.hidden{display:none;}
+
+/* ŞARKI KARTI */
+.song-card{
+  padding:15px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#fff,#ffe4ec);
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.cover{
+  width:100%;
+  max-width:250px;
+  border-radius:20px;
+  margin-bottom:10px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.song-card a{
+  display:inline-block;
+  margin-top:10px;
+  text-decoration:none;
+  color:white;
+  background:#ff4d6d;
+  padding:10px 20px;
+  border-radius:20px;
+}
+
+/* KALPLER */
+.floating-hearts span{
+  position:fixed;
+  bottom:-50px;
+  color:rgba(255,105,135,0.4);
+  animation:rise 10s linear infinite;
+}
+
+@keyframes rise{
+  from{transform:translateY(0);opacity:1}
+  to{transform:translateY(-110vh);opacity:0}
+}
+
+.heart{
+  position:fixed;
+  color:pink;
+  animation:float 3s linear;
+}
+
+@keyframes float{
+  from{transform:translateY(100vh);opacity:1}
+  to{transform:translateY(-10vh);opacity:0}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="floating-hearts" id="bg"></div>
+
+<!-- LOGIN -->
+
+<div class="login" id="login">
+  <h2>Parola Gir</h2>
+  <input type="password" id="pass">
+  <div class="info">İpucu: senin doğum tarihin</div>
+  <button onclick="giris()">Giriş</button>
+</div>
+
+<div id="site" class="hidden wrapper">
+
+<!-- 1 -->
+
+<div class="section">
+  <div class="card">
+    <h1>Aramızdaki soğukluğa son verelim</h1>
+    <p>
+      Bazı şeyler karışmış olabilir... ama ben artık her şeyi netleştirmek istiyorum.
+      Ne kırgınlık kalsın, ne yarım kalan şeyler.
+    </p>
+  </div>
+</div>
+
+<!-- 2 -->
+
+<div class="section">
+  <div class="card">
+    <h2>Dürüst Olalım</h2>
+    <p>
+      Bu belirsizliği bitirip, konuşalım.
+    </p>
+  </div>
+</div>
+
+<!-- FOTO -->
+
+<div class="section">
+  <div class="card">
+    <h2>Birlikte Güzel Anlar</h2>
+    <p>Gülüşler, küçük anlar… hepsi hala değerli.</p>
+
+```
+<div class="gallery">
+  <img src="eylo.jpeg">
+  <img src="eylo2.jpeg">
+  <img src="eylo3.jpeg">
+  <img src="eylo4.jpeg">
+  <img src="tilki.jpeg">
+</div>
+```
+
+  </div>
+</div>
+
+<!-- ŞARKI -->
+
+<div class="section">
+  <div class="card">
+    <h2>Bizim Şarkımız</h2>
+
+```
+<div class="song-card">
+  <img src="kapak.jpg" class="cover">
+  <p>Bu şarkı sana gelsin 🎧</p>
+  <a href="https://youtu.be/78toaFQjzsY?si=2LPh_kRMDuk-F4PG" target="_blank">Şarkıyı Aç</a>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- SON -->
+
+<div class="section">
+  <div class="card">
+    <h2>Son söz</h2>
+    <p>
+      Gel, her şeyi sakin şekilde konuşalım.
+      Aramızdaki bu soğukluğu bitirelim.
+    </p>
+    <button onclick="final()">Konuşmak ister misin?</button>
+  </div>
+</div>
+
+</div>
+
+<script>
+
+const PASSWORD="06112006";
+const WHATSAPP="905455290220"; // numaranı yaz
+
+function giris(){
+  if(document.getElementById("pass").value===PASSWORD){
+    document.getElementById("login").classList.add("hidden");
+    document.getElementById("site").classList.remove("hidden");
+    kalpUret();
+  }else alert("Yanlış parola");
+}
+
+function final(){
+  for(let i=0;i<50;i++){
+    let h=document.createElement("div");
+    h.innerHTML="❤";
+    h.className="heart";
+    h.style.left=Math.random()*100+"vw";
+    h.style.fontSize=(10+Math.random()*25)+"px";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),3000);
+  }
+
+  setTimeout(()=>{
+    window.location.href=
+    "https://wa.me/"+WHATSAPP+
+    "?text=BENİ ARA!!"
+  },2000);
+}
+
+function kalpUret(){
+  setInterval(()=>{
+    let span=document.createElement("span");
+    span.innerHTML="❤";
+    span.style.left=Math.random()*100+"vw";
+    span.style.fontSize=(10+Math.random()*20)+"px";
+    document.getElementById("bg").appendChild(span);
+    setTimeout(()=>span.remove(),10000);
+  },300);
+}
+
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting)e.target.classList.add("show");
+  });
+});
+
+document.querySelectorAll(".card").forEach(c=>obs.observe(c));
+
+</script>
+
+</body>
+</html>
